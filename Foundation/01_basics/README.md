@@ -22,6 +22,7 @@
 - Statements inside `main()` perform the required operations.
 - `return 0;` indicates successful program termination.
 
+
 #### Comments
 - Comments are used to explain the code.
 - The compiler ignores comments during compilation.
