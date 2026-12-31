@@ -9,6 +9,5 @@ int main()
     printf("Name: Hari\n");
     printf("Age: 20\n");
     printf("City: Coimbatore\n");
-
     return 0;
 }
